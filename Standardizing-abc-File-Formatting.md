@@ -26,7 +26,7 @@ K: key (required to be last)
 
 ## Separators
 
-Add a separator line between the music score and the word sections. 
+Add a separator line between the music score and the word sections. These and others are described in [Section 11. Stylesheet directives and pseudo-comments](https://abcnotation.com/wiki/abc:standard:v2.1#stylesheet_directives_and_pseudo-comments)
 
 ```
 %
