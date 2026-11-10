@@ -48,6 +48,14 @@ Note: this may NOT be the definite list -- it needs to be reviewed. See also the
 - wintertime.abc
 - wren-song.abc
 
+## Proposed Additions
+
+These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
+
+- holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
+- joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
+- trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
+
 ## Proposed Key Changes
 
 Here's what the email Karin sent to the group on October 22 said:
@@ -65,14 +73,6 @@ These require the most work on my part and, importantly, need my `abcm2ps` progr
 - cutty-wren.abc
 - gower-wassail.abc
 - good-king-wenceslaus.abc
-
-## Proposed Additions
-
-These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
-
-- holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
-- joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
-- trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
 
 ## Not included in the 2026 songbook
 
