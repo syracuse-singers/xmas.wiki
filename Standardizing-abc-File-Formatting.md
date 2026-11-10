@@ -40,7 +40,7 @@ We've been using both, but an effort will be made to prefer %%score going forwar
 
 ### Drumming Notes
 
-Although we sing a cappella, we've recently added a member who plays a frame drum. This has been especially helpful for when we sing in nosier venues. To that end, we are beginning to add a note that follows directly after the K: field and before the music block. This example is typical, but wording can vary appropriate to the song.
+Although we sing a cappella, we've recently added a member who plays a frame drum. This has been especially helpful for when we sing in noisier venues. To that end, we are beginning to add a note that follows directly after the K: field and before the music block. This example is typical, but wording can vary appropriate to the song.
 
 ```
 %
