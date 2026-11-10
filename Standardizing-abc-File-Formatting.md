@@ -14,13 +14,13 @@ To that end, an effort will be made to standardize ordering of the fields in abc
 ```
 X: reference number
 T: tune title
-C: - composer
-M: - meter
-L: - unit note length
-Q: - tempo
-P: - parts
-Z: - transcriber attribution
-R: - rhythm (e.g., reel, jig, hornpipe)
+C: composer
+M: meter
+L: unit note length
+Q: tempo
+P: parts
+Z: transcriber attribution
+R: rhythm (e.g., reel, jig, hornpipe)
 K: key (required to be last)
 ```
 
