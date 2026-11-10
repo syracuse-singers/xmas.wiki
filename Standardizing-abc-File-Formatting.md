@@ -42,13 +42,19 @@ According to [11.1 Voice grouping](https://abcnotation.com/wiki/abc:standard:v2.
 
 We've been using both, but an effort will be made to prefer `%%score` going forward, as it seems easier to get right. 
 
-Since our songbook has been created piecemeal for several decades, there have been a number of formatting conventions used. Optimally, every voice would have its own line, but in practice, we compromise in the interest of saving space -- i.e., ensuring that a score spans the fewest number of pages. Here are some of our formatting choices:
+Since our songbook has been created piecemeal for several decades, there have been a number of formatting conventions used. Optimally, every voice would have its own line:
 
 ```
 %%score [S A T B] 
 ```
 
-I should also note that in some songs, the parts are not explicitly split out into SATB voices -- e.g., The Boar's Head, where the verses are all unison and only the chorus breaks into separate parts. In cases like these, we use this as a common variant in the header:
+In practice, we compromise in the interest of saving space -- i.e., ensuring that a score spans the fewest number of pages. 
+
+```
+%%score [(S A) (T B)] 
+```
+
+Often, however, the parts are not explicitly split out into SATB voices -- e.g., The Boar's Head, where the verses are all unison and only the chorus breaks into separate parts. In cases like these, we use this as a common variant in the header:
 
 ```
 V:1 clef=treble
@@ -57,7 +63,7 @@ V:3 clef=bass
 V:4 clef=bass
 ```
 
-and combine it with the `%%score` formatting directive immediately before the chorus section, where it takes effect:
+with the formatting directive being: 
 
 ```
 %%score [(1 2) (3 4)]
@@ -82,6 +88,8 @@ Here are some of the wording variations we are currently using:
 ```
 Drumming: 3 beat lead in; drumming throughout
 Drumming: 4 beat lead in; quiet drumming throughout
+Drumming: 5 beat lead in; drumming throughout
+Drumming: 7 beat lead in; drumming throughout
 ```
 
 ### Separators
