@@ -9,7 +9,7 @@
 
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected". I haven't produced corresponding PDF scores for any of these yet. 
+Here are the songs where the abc has been "corrected". 
 
 - apple-tree-wassail.abc `0`
 - arise-hail-joyful-day.abc `* ^ % $`
@@ -17,6 +17,8 @@ Here are the songs where the abc has been "corrected". I haven't produced corres
 - boys-carol.abc `* ^ % $`
 - chanukah-solstice.abc `0`
 - chariots__harmony.abc `* ^ % $`
+
+Note: I haven't produced corresponding PDF scores for any of these yet. 
 
 ## To Do
 
