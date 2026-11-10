@@ -20,7 +20,7 @@ Here are the songs where the abc has been "corrected". I haven't produced corres
 
 ### To Do
 
-I have not gotten to these yet (or, for some, I have but need to go back and review changes). 
+I have not gotten to these yet. Or, rather, for some I have, but need to go back and review the changes made so far. 
 
 Note: this may NOT be the definite list -- it needs to be reviewed. See also the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
