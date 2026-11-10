@@ -1,4 +1,4 @@
-## abc Information Fields
+## Ordering abc Information Fields
 
 Section 3 "Information fields" of the [abc Standard v.2.1 (Dec 2011)](https://abcnotation.com/wiki/abc:standard:v2.1#information_fields) discusses the ordering of the fields in a tune. 
 
