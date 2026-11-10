@@ -30,18 +30,13 @@ Note: this may NOT be the definite list -- needs to be reviewed
 - cutty-wren.abc
 - death-or-glory-wassail.abc
 - down-in-yon-forest.abc
-- end-of-summer.abc
-- friendly-beasts.abc
-- gaudete.abc
 - gloucestershire-wassail.abc
 - good-king-wenceslaus.abc
 - gower-wassail.abc
 - holly-and-ivy_karpeles.abc
-- horsham-tipteerers-carol.abc
 - hunting-the-cutty-wren.abc
 - hunting-the-wren.abc
-- i_am_christmas_SATB.abc
-- i-am-christmas__harmony.abc
+- in-praise-of-christmas__harmony.abc
 - in-the-bleak-midwinter.abc
 - liverpool.abc
 - lo-how-a-rose.abc
@@ -61,9 +56,10 @@ Note: this may NOT be the definite list -- needs to be reviewed
 
 ## Proposed Additions
 
-These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled
+These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
 
 - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
+- joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
 - trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
 
 ## Not included in the 2026 songbook
@@ -71,13 +67,18 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 - back-lane.abc
 - boars-head_all-latin.abc
 - chariots.abc
-- coppers_christmas_song.abc
+- coppers_christmas_song.abc (Group wanted to update the lyrics, using this tune, but Jackie Oates)
 - coppers-christmas-song__harmony.abc
 - ding-dong-bell.abc
 - dona-nobis-pacem.abc
+- end-of-summer.abc
+- friendly-beasts.abc
+- gaudete.abc
 - holly-and-ivy_sharp.abc
 - homeless_wassail.abc
-- in-praise-of-christmas__harmony.abc (Dan was going to come up with new setting; maybe next year?)
+- horsham-tipteerers-carol.abc
+- i_am_christmas_SATB.abc
+- i-am-christmas__harmony.abc (Dan was going to come up with new setting; maybe next year?)
 - in-praise-of-christmas.abc
 - kentucky-wassail.abc
 - king-herod-and-the-cock.abc
