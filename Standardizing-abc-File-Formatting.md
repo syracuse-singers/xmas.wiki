@@ -42,6 +42,27 @@ According to [11.1 Voice grouping](https://abcnotation.com/wiki/abc:standard:v2.
 
 We've been using both, but an effort will be made to prefer `%%score` going forward, as it seems easier to get right. 
 
+Since our songbook has been created piecemeal for several decades, there have been a number of formatting conventions used. Optimally, every voice would have its own line, but in practice, we compromise in the interest of saving space -- i.e., ensuring that a score spans the fewest number of pages. Here are some of our formatting choices:
+
+```
+%%score [S A T B] 
+```
+
+I should also note that in some songs, the parts are not explicitly split out into SATB voices -- e.g., The Boar's Head, where the verses are all unison and only the chorus breaks into separate parts. In cases like these, we use this as a common variant in the header:
+
+```
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=bass
+V:4 clef=bass
+```
+
+and combine it with the `%%score` formatting directive immediately before the chorus section, where it takes effect:
+
+```
+%%score [(1 2) (3 4)]
+```
+
 ### Drumming Notes
 
 Although we sing a cappella, we've recently added a member who plays a frame drum. This has been especially helpful for when we sing in noisier venues. To that end, we are beginning to add a note that follows directly after the K: field and before the music block. This example is typical, but wording can vary appropriate to the song.
@@ -54,6 +75,13 @@ Drumming: 4 beat lead in; quiet drumming throughout
 %%endtext
 %%vskip 1.0cm
 %
+```
+
+Here are some of the wording variations we are currently using:
+
+```
+Drumming: 3 beat lead in; drumming throughout
+Drumming: 4 beat lead in; quiet drumming throughout
 ```
 
 ### Separators
