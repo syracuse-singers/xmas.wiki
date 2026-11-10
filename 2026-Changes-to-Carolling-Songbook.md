@@ -60,7 +60,7 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 
 ## Proposed Key Changes
 
-Here's what the email Karin sent to the group on October 22 said:
+Here's are the changes Karin recorded from suggestions made by Dan and Susan on October 22:
 
 ```
 Come See the Boys: start on F4, the F above middle C (key of Bflat, two flats)
