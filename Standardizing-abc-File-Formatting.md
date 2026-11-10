@@ -37,6 +37,21 @@ Note: According to [11.1 Voice grouping](https://abcnotation.com/wiki/abc:standa
 >  Both %%score and %%staves directives accept the same parameters, but measure bar indications work the opposite way. Therefore, %%staves [S|A|T|B] is equivalent to %%score [S A T B] and means that continued bar lines are not drawn between the associated staves, while %%staves [S A T B] is equivalent to %%score [S|A|T|B] and means that they are drawn.
 
 We've been using both, but an effort will be made to prefer %%score going forward, as it seems easier to get right. 
+
+### Drumming Notes
+
+Although we sing a cappella, we've recently added a member who plays a frame drum. This has been especially helpful for when we sing in nosier venues. To that end, we are beginning to add a note that follows directly after the K: field and before the music block. This example is typical, but wording can vary appropriate to the song.
+
+```
+%
+%%textfont Times-Italic 14
+%%begintext fill
+Drumming: 4 beat lead in; quiet drumming throughout
+%%endtext
+%%vskip 1.0cm
+%
+```
+
 ## Formatting Directives
 
 These and others are described in [Section 11. Stylesheet directives and pseudo-comments](https://abcnotation.com/wiki/abc:standard:v2.1#stylesheet_directives_and_pseudo-comments) and especially [11.4. Formatting directives](https://abcnotation.com/wiki/abc:standard:v2.1#formatting_directives)
