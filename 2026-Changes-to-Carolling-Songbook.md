@@ -20,9 +20,7 @@ Here are the songs where the abc has been "corrected". I haven't produced corres
 
 ### To Do
 
-I have not gotten to these yet (or, for some, I have but need to go back and review changes). 
-
-Note: this may NOT be the definite list -- needs to be reviewed
+I have not gotten to these yet (or, for some, I have but need to go back and review changes). Note: this may NOT be the definite list -- it needs to be reviewed. See also the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
 - death-or-glory-wassail.abc
 - down-in-yon-forest.abc
