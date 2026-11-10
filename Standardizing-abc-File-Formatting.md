@@ -32,11 +32,11 @@ K: key (required to be last)
 
 ## Formatting Directives
 
-These and others are described in [Section 11. Stylesheet directives and pseudo-comments](https://abcnotation.com/wiki/abc:standard:v2.1#stylesheet_directives_and_pseudo-comments).
+These and others are described in [Section 11. Stylesheet directives and pseudo-comments](https://abcnotation.com/wiki/abc:standard:v2.1#stylesheet_directives_and_pseudo-comments). See especially, [11.4. Formatting directives](https://abcnotation.com/wiki/abc:standard:v2.1#formatting_directives)
 
 ### Voice grouping
 
-Note: According to [11.1 Voice grouping](https://abcnotation.com/wiki/abc:standard:v2.1#voice_grouping), 
+According to [11.1 Voice grouping](https://abcnotation.com/wiki/abc:standard:v2.1#voice_grouping)
 
 >  Both %%score and %%staves directives accept the same parameters, but measure bar indications work the opposite way. Therefore, `%%staves [S|A|T|B] `is equivalent to `%%score [S A T B]` and means that continued bar lines are not drawn between the associated staves, while `%%staves [S A T B]` is equivalent to `%%score [S|A|T|B]` and means that they are drawn.
 
@@ -58,7 +58,7 @@ Drumming: 4 beat lead in; quiet drumming throughout
 
 ### Separators
 
-Add a separator line between the music score and the word sections. Documentation for these can be found in [11.4. Formatting directives](https://abcnotation.com/wiki/abc:standard:v2.1#formatting_directives)
+Add a separator line between the music score and the word sections. 
 
 ```
 %
