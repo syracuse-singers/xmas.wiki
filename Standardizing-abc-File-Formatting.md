@@ -18,15 +18,15 @@ C: composer
 M: meter
 L: unit note length
 Q: tempo
-P: parts
+P: parts (probably not relevant)
 V:1 clef=treble name="Soprano" sname="S"
 V:2 clef=treble name="Alto"    sname="A"
 V:3 clef=treble name="Tenor"   sname="T"
 V:4 clef=bass   name="Bass"    sname="B"
-%%score [1 2 3 4]
+%%staves [1 | 2 | 3 | 4]
 U: H = fermata
 Z: transcriber attribution
-R: rhythm (e.g., reel, jig, hornpipe)
+R: rhythm (e.g., reel, jig, hornpipe - probably not relevant)
 K: key (required to be last)
 ```
 
