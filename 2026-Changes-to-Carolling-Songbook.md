@@ -26,13 +26,9 @@ I have not gotten to these yet (or, for some, I have but need to go back and rev
 
 Note: this may NOT be the definite list -- needs to be reviewed
 
-- come-see-the-boys-go-round.abc
-- cutty-wren.abc
 - death-or-glory-wassail.abc
 - down-in-yon-forest.abc
 - gloucestershire-wassail.abc
-- good-king-wenceslaus.abc
-- gower-wassail.abc
 - holly-and-ivy_karpeles.abc
 - hunting-the-cutty-wren.abc
 - hunting-the-wren.abc
@@ -54,6 +50,24 @@ Note: this may NOT be the definite list -- needs to be reviewed
 - wintertime.abc
 - wren-song.abc
 
+## Proposed Key Changes
+
+Here's what the email Karin sent to the group on October 22 said:
+
+```
+Come See the Boys: start on F4, the F above middle C (key of Bflat, two flats)
+Cutty Wren: start on G3, the G below middle C. (key of Dminor, 1 flat)
+Gower: start on D natural
+Good King Wenceslas: Start on F4, the F above middle C (key of Bflat, one flat)
+```
+
+These require the most work on my part and, importantly, need my `abcm2ps` program to be working (which it isn't). Therefore, I'm doing these last. 
+
+- come-see-the-boys-go-round.abc
+- cutty-wren.abc
+- gower-wassail.abc
+- good-king-wenceslaus.abc
+
 ## Proposed Additions
 
 These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
@@ -67,7 +81,7 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 - back-lane.abc
 - boars-head_all-latin.abc
 - chariots.abc
-- coppers_christmas_song.abc (Group wanted to update the lyrics, using this tune, but Jackie Oates)
+- coppers_christmas_song.abc (Group wanted to update the lyrics, using this tune, but with Jackie Oates alternative lyrics. New file name will be trees-are-all-bare.abc)
 - coppers-christmas-song__harmony.abc
 - ding-dong-bell.abc
 - dona-nobis-pacem.abc
