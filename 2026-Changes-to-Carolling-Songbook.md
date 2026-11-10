@@ -9,9 +9,9 @@
 
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected" (or not). Songs that will not be included in the 2026 songbook are listed at the end.
+Here are the songs where the abc has been "corrected". I haven't produced corresponding PDF scores for any of these yet. 
 
-I haven't produced corresponding PDF scores for any of these yet. 
+Songs that will not be included in the 2026 songbook are [listed at the end](#not-included-in-the-2026-songbook).
 
 - apple-tree-wassail.abc `0`
 - arise-hail-joyful-day.abc `* ^ % $`
