@@ -20,7 +20,9 @@ I haven't produced corresponding PDF scores for any of these yet.
 - chanukah-solstice.abc `0`
 - chariots__harmony.abc `* ^ % $`
 
-### I have not gotten to these yet (or, for some, I have but need to go back and review changes).
+### To Do
+
+I have not gotten to these yet (or, for some, I have but need to go back and review changes).
 
 - come-see-the-boys-go-round.abc
 - coppers_christmas_song.abc
