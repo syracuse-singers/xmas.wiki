@@ -23,6 +23,7 @@ Here are the songs where the abc has been "corrected".
 - holly-and-ivy_karpeles.abc `* ^ % $`
 - holly-and-ivy_secular.abc `* ^ % $`
 - hunting-the-cutty-wren.abc `* $`
+- hunting-the-wren.abc `* $`
 
 Note: I haven't produced corresponding PDF scores for any of these yet. 
 
@@ -30,9 +31,8 @@ Note: I haven't produced corresponding PDF scores for any of these yet.
 
 I have not gotten to these yet. Or, rather, for some I have, but need to go back and review the changes made so far. 
 
-Note: this may NOT be the definite list -- it needs to be reviewed. See also the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
+Note: this may NOT be the final list of tunes to include in the songbook - it needs to be reviewed.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
-- hunting-the-wren.abc
 - in-praise-of-christmas__harmony.abc
 - in-the-bleak-midwinter.abc
 - liverpool.abc
