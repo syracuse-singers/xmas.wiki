@@ -32,23 +32,18 @@ Here are the songs where the abc has been "corrected".
 - o-little-one-sweet.abc `* %`
 - orientus-partibus.abc `* ^ $`
 - over-the-hill.abc `*`
+- please-to-see-the-king.abc `* % ^ $`
+- rolling-downward.abc `* ^ $`
+- rumsey-road-wassail.abc `* ^ $`
+- shepherds-arise.abc `* ^ $`
+- sherburne.abc `* % ^`
+- somerset-wassail.abc `* % ^`
+- wintertime.abc `*`
+- wren-song.abc `* ^ $`
 
-Note: I haven't produced corresponding PDF scores for any of these yet. 
+I haven't produced corresponding PDF scores for any of these yet. 
 
-## To Do
-
-I have not gotten to these yet. Or, rather, for some I have, but need to go back and review the changes made so far. 
-
-Note: this may NOT be the final list of tunes to include in the songbook - it needs to be reviewed.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
-
-- please-to-see-the-king.abc
-- rolling-downward.abc
-- rumsey-road-wassail.abc
-- shepherds-arise.abc
-- sherburne.abc
-- somerset-wassail.abc
-- wintertime.abc
-- wren-song.abc
+Caveat: This is probably NOT be the final list of tunes to include in the songbook - it needs to be reviewed by the group.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
 
 ## Proposed Additions
 
