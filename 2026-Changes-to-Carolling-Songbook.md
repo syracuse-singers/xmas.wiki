@@ -50,7 +50,7 @@ Caveat: This is probably NOT be the final list of tunes to include in the songbo
 These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
 
 - DONE - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
-- joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
+- [IN PROGRESS](https://github.com/syracuse-singers/xmas/commit/712bd3c246d96351de619ae0f5bb079bf8b0a4d1#r2) - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
 - trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
 
 ## Proposed Key Changes
