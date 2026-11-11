@@ -2,9 +2,9 @@
 
 - `0` - No changes required
 - `*` - Standardize field order
-- `^` - Added drumming note
 - `%` - Standardize `%%score` convention for parts
-- `$` - Added separator between tune block and lyric block
+- `^` - Add drumming note
+- `$` - Add separator between tune block and lyric block
 - `@` - Change key (starting note)
 
 ## 2026 Songbook
@@ -12,19 +12,24 @@
 Here are the songs where the abc has been "corrected". 
 
 - apple-tree-wassail.abc `0`
-- arise-hail-joyful-day.abc `* ^ % $`
-- boars-head.abc `* ^ % $`
-- boys-carol.abc `* ^ % $`
+- arise-hail-joyful-day.abc `* % ^ $`
+- boars-head.abc `* % ^ $`
+- boys-carol.abc `* % ^ $`
 - chanukah-solstice.abc `0`
-- chariots__harmony.abc `* ^ % $`
+- chariots__harmony.abc `* % ^ $`
 - death-or-glory-wassail.abc `* ^ $`
-- down-in-yon-forest.abc `* ^ % $`
-- gloucestershire-wassail.abc `* ^ %`
-- holly-and-ivy_karpeles.abc `* ^ % $`
-- holly-and-ivy_secular.abc `* ^ % $`
+- down-in-yon-forest.abc `* % ^ $`
+- gloucestershire-wassail.abc `* % ^`
+- holly-and-ivy_karpeles.abc `* % ^ $`
+- holly-and-ivy_secular.abc `* % ^ $`
 - hunting-the-cutty-wren.abc `* $`
 - hunting-the-wren.abc `* $`
 - in-praise-of-christmas.abc `*`
+- in-the-bleak-midwinter.abc `* % ^`
+- liverpool.abc `*`
+- lo-how-a-rose.abc `* % ^ $`
+- macaronic-carol.abc `* % ^ $`
+- o-little-one-sweet.abc `* %`
 
 Note: I haven't produced corresponding PDF scores for any of these yet. 
 
@@ -34,12 +39,6 @@ I have not gotten to these yet. Or, rather, for some I have, but need to go back
 
 Note: this may NOT be the final list of tunes to include in the songbook - it needs to be reviewed.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
-- in-the-bleak-midwinter.abc
-- liverpool.abc
-- lo-how-a-rose.abc
-- macaronic-carol.abc
-- o-little-one-sweet.abc
-- old-apple-tree.abc
 - orientus-partibus.abc
 - over-the-hill.abc
 - please-to-see-the-king.abc
@@ -99,5 +98,6 @@ These require the most work on my part and, importantly, need my `abcm2ps` progr
 - king-herod-and-the-cock.abc
 - o-little-town-of-bethlehem__rising-sun.abc
 - o-little-town-of-bethlehem.abc
+- old-apple-tree.abc `* $`
 - rolling-downward__harmony.abc
 - shepherds-arise__2-part.abc
