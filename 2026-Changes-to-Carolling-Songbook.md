@@ -1,11 +1,11 @@
 ## Legend
 
-- No changes required `0`
-- Standardize field order `*`
-- Added drumming note `^`
-- Standardize `%%score` convention for parts `%`
-- Added separator between tune block and lyric block `$`
-- Change key (starting note) `@`
+- `0` - No changes required
+- `*` - Standardize field order
+- `^` - Added drumming note
+- `%` - Standardize `%%score` convention for parts
+- `$` - Added separator between tune block and lyric block
+- `@` - Change key (starting note)
 
 ## 2026 Songbook
 
@@ -17,6 +17,12 @@ Here are the songs where the abc has been "corrected".
 - boys-carol.abc `* ^ % $`
 - chanukah-solstice.abc `0`
 - chariots__harmony.abc `* ^ % $`
+- death-or-glory-wassail.abc `* ^ $`
+- down-in-yon-forest.abc `* ^ % $`
+- gloucestershire-wassail.abc `* ^ %`
+- holly-and-ivy_karpeles.abc `* ^ % $`
+- holly-and-ivy_secular.abc `* ^ % $`
+- hunting-the-cutty-wren.abc `* $`
 
 Note: I haven't produced corresponding PDF scores for any of these yet. 
 
@@ -26,11 +32,6 @@ I have not gotten to these yet. Or, rather, for some I have, but need to go back
 
 Note: this may NOT be the definite list -- it needs to be reviewed. See also the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
-- death-or-glory-wassail.abc
-- down-in-yon-forest.abc
-- gloucestershire-wassail.abc
-- holly-and-ivy_karpeles.abc
-- hunting-the-cutty-wren.abc
 - hunting-the-wren.abc
 - in-praise-of-christmas__harmony.abc
 - in-the-bleak-midwinter.abc
