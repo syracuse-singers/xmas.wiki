@@ -24,6 +24,7 @@ Here are the songs where the abc has been "corrected".
 - holly-and-ivy_secular.abc `* ^ % $`
 - hunting-the-cutty-wren.abc `* $`
 - hunting-the-wren.abc `* $`
+- in-praise-of-christmas.abc `*`
 
 Note: I haven't produced corresponding PDF scores for any of these yet. 
 
@@ -33,7 +34,6 @@ I have not gotten to these yet. Or, rather, for some I have, but need to go back
 
 Note: this may NOT be the final list of tunes to include in the songbook - it needs to be reviewed.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
-- in-praise-of-christmas__harmony.abc
 - in-the-bleak-midwinter.abc
 - liverpool.abc
 - lo-how-a-rose.abc
@@ -61,7 +61,7 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 
 ## Proposed Key Changes
 
-Here's are the changes Karin recorded from suggestions made by Dan and Susan on October 22:
+Here's are the changes Karin reported on October 22 from suggestions made by Dan and Susan:
 
 ```
 Come See the Boys: start on F4, the F above middle C (key of Bflat, two flats)
@@ -94,7 +94,7 @@ These require the most work on my part and, importantly, need my `abcm2ps` progr
 - horsham-tipteerers-carol.abc
 - i_am_christmas_SATB.abc
 - i-am-christmas__harmony.abc (Dan was going to come up with new setting; maybe next year?)
-- in-praise-of-christmas.abc
+- in-praise-of-christmas__harmony.abc
 - kentucky-wassail.abc
 - king-herod-and-the-cock.abc
 - o-little-town-of-bethlehem__rising-sun.abc
