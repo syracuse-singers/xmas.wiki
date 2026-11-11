@@ -30,6 +30,8 @@ Here are the songs where the abc has been "corrected".
 - lo-how-a-rose.abc `* % ^ $`
 - macaronic-carol.abc `* % ^ $`
 - o-little-one-sweet.abc `* %`
+- orientus-partibus.abc `* ^ $`
+- over-the-hill.abc `*`
 
 Note: I haven't produced corresponding PDF scores for any of these yet. 
 
@@ -39,8 +41,6 @@ I have not gotten to these yet. Or, rather, for some I have, but need to go back
 
 Note: this may NOT be the final list of tunes to include in the songbook - it needs to be reviewed.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
-- orientus-partibus.abc
-- over-the-hill.abc
 - please-to-see-the-king.abc
 - rolling-downward.abc
 - rumsey-road-wassail.abc
