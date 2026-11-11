@@ -1,105 +1,103 @@
-## Ordering abc Information Fields
+## Legend
 
-Section 3 "Information fields" of the [abc Standard v.2.1 (Dec 2011)](https://abcnotation.com/wiki/abc:standard:v2.1#information_fields) discusses the ordering of the fields in a tune. 
+- `0` - No changes required
+- `*` - Standardize field order
+- `%` - Standardize `%%score` convention for parts
+- `^` - Add drumming note
+- `$` - Add separator between tune block and lyric block
+- `@` - Change key (starting note)
 
-> Although information fields in the tune header may be written in any order (subject to X:, T: and K: coming first, second and last, respectively), it does make sense for users to stick to a common ordering, if for no other reason than it makes public domain abc code more readable. Typical ordering of the tune header puts fundamental tune identification details first (X, T, C, O, R), with information fields relating to how the tune is played last (P, V, M, L, Q, K). Background information (B, D, F, G, H, N, S, Z) and information on how the abc code should be interpreted (I, m, U) then tends to appear in the middle of the tune header. Words (W) may be included in the tune header but are usually placed at the end of the tune body.
+## 2026 Songbook
 
-Additionally, it notes that 
+Here are the songs where the abc has been "corrected". 
 
-> All information fields, with the exception of X:, may appear more than once in an
-abc tune.
+- apple-tree-wassail.abc `0`
+- arise-hail-joyful-day.abc `* % ^ $`
+- boars-head.abc `* % ^ $`
+- boys-carol.abc `* % ^ $`
+- chanukah-solstice.abc `0`
+- chariots__harmony.abc `* % ^ $`
+- death-or-glory-wassail.abc `* ^ $`
+- down-in-yon-forest.abc `* % ^ $`
+- gloucestershire-wassail.abc `* % ^`
+- holly-and-ivy_karpeles.abc `* % ^ $`
+- holly-and-ivy_secular.abc `* % ^ $`
+- hunting-the-cutty-wren.abc `* $`
+- hunting-the-wren.abc `* $`
+- in-praise-of-christmas.abc `*`
+- in-the-bleak-midwinter.abc `* % ^`
+- liverpool.abc `*`
+- lo-how-a-rose.abc `* % ^ $`
 
-To that end, an effort will be made to standardize ordering of the fields in abc files in the xmas repository to the following ordering:
+Note: I haven't produced corresponding PDF scores for any of these yet. 
 
-```
-X: reference number
-T: tune title
-C: composer
-M: meter
-L: unit note length
-Q: tempo
-P: parts (probably not relevant)
-V:1 clef=treble name="Soprano" sname="S"
-V:2 clef=treble name="Alto"    sname="A"
-V:3 clef=treble name="Tenor"   sname="T"
-V:4 clef=bass   name="Bass"    sname="B"
-%%score [S A T B] 
-U: H = fermata
-Z: transcriber attribution
-R: rhythm (e.g., reel, jig, hornpipe - probably not relevant)
-K: key (required to be last)
-```
+## To Do
 
-## Formatting Directives
+I have not gotten to these yet. Or, rather, for some I have, but need to go back and review the changes made so far. 
 
-These and others are described in [Section 11. Stylesheet directives and pseudo-comments](https://abcnotation.com/wiki/abc:standard:v2.1#stylesheet_directives_and_pseudo-comments). See especially, [11.4. Formatting directives](https://abcnotation.com/wiki/abc:standard:v2.1#formatting_directives)
+Note: this may NOT be the final list of tunes to include in the songbook - it needs to be reviewed.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook).
 
-### Voice grouping
+- macaronic-carol.abc
+- o-little-one-sweet.abc
+- old-apple-tree.abc
+- orientus-partibus.abc
+- over-the-hill.abc
+- please-to-see-the-king.abc
+- rolling-downward.abc
+- rumsey-road-wassail.abc
+- shepherds-arise.abc
+- sherburne.abc
+- somerset-wassail.abc
+- wintertime.abc
+- wren-song.abc
 
-According to [11.1 Voice grouping](https://abcnotation.com/wiki/abc:standard:v2.1#voice_grouping)
+## Proposed Additions
 
->  Both %%score and %%staves directives accept the same parameters, but measure bar indications work the opposite way. Therefore, `%%staves [S|A|T|B] `is equivalent to `%%score [S A T B]` and means that continued bar lines are not drawn between the associated staves, while `%%staves [S A T B]` is equivalent to `%%score [S|A|T|B]` and means that they are drawn.
+These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
 
-We've been using both, but an effort will be made to prefer `%%score` going forward, as it seems easier to get right. 
+- DONE - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
+- joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
+- trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
 
-Since our songbook has been created piecemeal for several decades, there have been a number of formatting conventions used. Optimally, every voice would have its own line:
+## Proposed Key Changes
 
-```
-%%score [S A T B] 
-```
-
-In practice, we compromise in the interest of saving space -- i.e., ensuring that a score spans the fewest number of pages. 
-
-```
-%%score [(S A) (T B)] 
-```
-
-Often, however, the parts are not explicitly split out into SATB voices -- e.g., The Boar's Head, where the verses are all unison and only the chorus breaks into separate parts. In cases like these, we use this as a common variant in the header:
-
-```
-V:1 clef=treble
-V:2 clef=treble
-V:3 clef=bass
-V:4 clef=bass
-```
-
-with the formatting directive being: 
+Here's are the changes Karin reported on October 22 from suggestions made by Dan and Susan:
 
 ```
-%%score [(1 2) (3 4)]
+Come See the Boys: start on F4, the F above middle C (key of Bflat, two flats)
+Cutty Wren: start on G3, the G below middle C. (key of Dminor, 1 flat)
+Gower: start on D natural
+Good King Wenceslas: Start on F4, the F above middle C (key of Bflat, one flat)
 ```
 
-### Drumming Notes
+These require the most work on my part and, importantly, need my `abcm2ps` program to be working (which it isn't). Therefore, I'm doing these last. 
 
-Although we sing a cappella, we've recently added a member who plays a frame drum. This has been especially helpful for when we sing in noisier venues. To that end, we are beginning to add a note that follows directly after the K: field and before the music block. This example is typical, but wording can vary appropriate to the song.
+- come-see-the-boys-go-round.abc
+- cutty-wren.abc
+- gower-wassail.abc
+- good-king-wenceslaus.abc
 
-```
-%
-%%textfont Times-Italic 14
-%%begintext fill
-Drumming: 4 beat lead in; quiet drumming throughout
-%%endtext
-%%vskip 1.0cm
-%
-```
+## Not included in the 2026 songbook
 
-Here are some of the wording variations we are currently using:
-
-```
-Drumming: 3 beat lead in; drumming throughout
-Drumming: 4 beat lead in; quiet drumming throughout
-Drumming: 5 beat lead in; drumming throughout
-Drumming: 7 beat lead in; drumming throughout
-```
-
-### Separators
-
-Add a separator line between the music score and the word sections. 
-
-```
-%
-%%vskip 1.0cm
-%%sep 0.2cm 0.2cm 7cm
-%%vskip 0.8cm
-%
-```
+- back-lane.abc
+- boars-head_all-latin.abc
+- chariots.abc
+- coppers_christmas_song.abc (Group wanted to update the lyrics, using this tune, but with Jackie Oates alternative lyrics. New file name will be trees-are-all-bare.abc)
+- coppers-christmas-song__harmony.abc
+- ding-dong-bell.abc
+- dona-nobis-pacem.abc
+- end-of-summer.abc
+- friendly-beasts.abc
+- gaudete.abc
+- holly-and-ivy_sharp.abc
+- homeless_wassail.abc
+- horsham-tipteerers-carol.abc
+- i_am_christmas_SATB.abc
+- i-am-christmas__harmony.abc (Dan was going to come up with new setting; maybe next year?)
+- in-praise-of-christmas__harmony.abc
+- kentucky-wassail.abc
+- king-herod-and-the-cock.abc
+- o-little-town-of-bethlehem__rising-sun.abc
+- o-little-town-of-bethlehem.abc
+- rolling-downward__harmony.abc
+- shepherds-arise__2-part.abc
