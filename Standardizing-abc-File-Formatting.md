@@ -111,3 +111,8 @@ If, instead, need to start the word block on a new page, use the `%%newpage` dir
 %%newpage
 %
 ```
+
+### Other Useful Directives
+
+- When we want each staff to contain ⟨n⟩ measures, we use the `%%barsperstaff ⟨n⟩` directive in the source.
+- If the last line contains fewer measures that do not extend to the entire width of the page, we can force the alignment using the `%%stretchlast` directive.
