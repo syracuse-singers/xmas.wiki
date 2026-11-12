@@ -1,6 +1,6 @@
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected"  : upload revised file
+Here are the songs where the abc has been "corrected"
 
 - [x] apple-tree-wassail.abc `*`
 - [x] arise-hail-joyful-day.abc `* % ^ $`
@@ -18,9 +18,9 @@ Here are the songs where the abc has been "corrected"  : upload revised file
 - [x] in-praise-of-christmas.abc `*`
 - [x] in-the-bleak-midwinter.abc `* % ^`
 - [x] joy-shall-be-yours.abc `N`
-- [ ] liverpool.abc `*`
-- [ ] lo-how-a-rose.abc `* % ^ $`
-- [ ] macaronic-carol.abc `* % ^ $`
+- [x] liverpool.abc `*`
+- [x] lo-how-a-rose.abc `* % ^ $`
+- [x] macaronic-carol.abc `* % ^ $`
 - [ ] o-little-one-sweet.abc `* %`
 - [ ] orientus-partibus.abc `* ^ $`
 - [ ] over-the-hill.abc `*`
@@ -33,7 +33,7 @@ Here are the songs where the abc has been "corrected"  : upload revised file
 - [ ] wintertime.abc `*`
 - [ ] wren-song.abc `* ^ $`
 
-I am now starting to produce corresponding individual PDF scores. Items that are "done" - i.e., both abc and pdf files edited and uploaded - are marked with a check in the checkbox in front of each file. 
+I am now starting to produce corresponding individual PDF scores. When both the abc and pdf files have been edited/created and uploaded to the repository, they are marked with a checkmark in the checkbox in front of each item. 
 
 Caveat: This is probably NOT the final list of tunes to include in the songbook - it needs to be reviewed by the group.  We also need to review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
 
@@ -60,7 +60,7 @@ I will to figure out how to align the new words to the existing tune.
 
 ## Proposed Key Changes
 
-Here are the changes Karin reported on October 22 from suggestions made by Dan and Susan:
+Here are the key changes Karin compiled on October 22 from suggestions made by Dan and Susan:
 
 ```
 Come See the Boys: start on F4, the F above middle C (key of Bflat, two flats)
