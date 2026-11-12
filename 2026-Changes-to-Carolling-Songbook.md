@@ -8,9 +8,13 @@ Here are the songs where the abc has been "corrected"
 - [x] boys-carol.abc `* % ^ $`
 - [x] chanukah-solstice.abc `0`
 - [x] chariots__harmony.abc `* % ^ $`
+- [ ] come-see-the-boys-go-round.abc
+- [ ] cutty-wren.abc
 - [x] death-or-glory-wassail.abc `* ^ $`
 - [x] down-in-yon-forest.abc `* % ^`
 - [x] gloucestershire-wassail.abc `* % ^`
+- [ ] gower-wassail.abc
+- [ ] good-king-wenceslaus.abc
 - [x] holly-and-ivy_karpeles.abc `* % ^ $`
 - [x] holly-and-ivy_secular.abc `N`
 - [x] hunting-the-cutty-wren.abc `* $`
@@ -27,11 +31,11 @@ Here are the songs where the abc has been "corrected"
 - [x] please-to-see-the-king.abc `* % ^ $`
 - [x] rolling-downward.abc `* ^ $`
 - [x] rumsey-road-wassail.abc `* ^ $`
-- [ ] shepherds-arise.abc `* ^ $`
-- [ ] sherburne.abc `* % ^`
-- [ ] somerset-wassail.abc `* % ^`
-- [ ] wintertime.abc `*`
-- [ ] wren-song.abc `* ^ $`
+- [x] shepherds-arise.abc `* ^ $`
+- [x] sherburne.abc `* % ^`
+- [x] somerset-wassail.abc `* % ^`
+- [x] wintertime.abc `*`
+- [x] wren-song.abc `* ^ $`
 
 I am now starting to produce corresponding individual PDF scores. When both the abc and pdf files have been edited/created and uploaded to the repository, they are marked with a checkmark in the checkbox in front of each item. 
 
