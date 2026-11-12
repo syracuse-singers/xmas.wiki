@@ -21,12 +21,12 @@ Here are the songs where the abc has been "corrected"
 - [x] liverpool.abc `*`
 - [x] lo-how-a-rose.abc `* % ^ $`
 - [x] macaronic-carol.abc `* % ^ $`
-- [ ] o-little-one-sweet.abc `* %`
-- [ ] orientus-partibus.abc `* ^ $`
-- [ ] over-the-hill.abc `*`
-- [ ] please-to-see-the-king.abc `* % ^ $`
-- [ ] rolling-downward.abc `* ^ $`
-- [ ] rumsey-road-wassail.abc `* ^ $`
+- [x] o-little-one-sweet.abc `* %`
+- [x] orientus-partibus.abc `* ^ $`
+- [x] over-the-hill.abc `*`
+- [x] please-to-see-the-king.abc `* % ^ $`
+- [x] rolling-downward.abc `* ^ $`
+- [x] rumsey-road-wassail.abc `* ^ $`
 - [ ] shepherds-arise.abc `* ^ $`
 - [ ] sherburne.abc `* % ^`
 - [ ] somerset-wassail.abc `* % ^`
