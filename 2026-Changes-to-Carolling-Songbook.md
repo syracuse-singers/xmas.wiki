@@ -1,23 +1,23 @@
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected". <span style="display:none">: upload revised file</span>
+Here are the songs where the abc has been "corrected".: upload revised file
 
-- [x] apple-tree-wassail.abc `* P`
+- [x] apple-tree-wassail.abc `*`
 - [x] arise-hail-joyful-day.abc `* % ^ $`
 - [x] boars-head.abc `* % ^ $`
 - [x] boys-carol.abc `* % ^ $`
-- [ ] chanukah-solstice.abc `0`
-- [ ] chariots__harmony.abc `* % ^ $`
-- [ ] death-or-glory-wassail.abc `* ^ $`
-- [ ] down-in-yon-forest.abc `* % ^ $`
-- [ ] gloucestershire-wassail.abc `* % ^`
-- [ ] holly-and-ivy_karpeles.abc `* % ^ $`
-- [x] holly-and-ivy_secular.abc `N P`
+- [x] chanukah-solstice.abc `0`
+- [x] chariots__harmony.abc `* % ^ $`
+- [x] death-or-glory-wassail.abc `* ^ $`
+- [x] down-in-yon-forest.abc `* % ^`
+- [x] gloucestershire-wassail.abc `* % ^`
+- [x] holly-and-ivy_karpeles.abc `* % ^ $`
+- [x] holly-and-ivy_secular.abc `N`
 - [ ] hunting-the-cutty-wren.abc `* $`
 - [ ] hunting-the-wren.abc `* $`
 - [ ] in-praise-of-christmas.abc `*`
 - [ ] in-the-bleak-midwinter.abc `* % ^`
-- [x] joy-shall-be-yours.abc `N P`
+- [x] joy-shall-be-yours.abc `N`
 - [ ] liverpool.abc `*`
 - [ ] lo-how-a-rose.abc `* % ^ $`
 - [ ] macaronic-carol.abc `* % ^ $`
@@ -39,14 +39,13 @@ Caveat: This is probably NOT the final list of tunes to include in the songbook 
 
 ### Legend
 
+- `N` - New
 - `0` - No changes required
 - `*` - Standardize field order
 - `%` - Standardize `%%score` convention for parts
 - `^` - Add drumming note
 - `$` - Add separator between tune block and lyric block
-- `@` - Change key (starting note)
-- `N` - New
-- `P` - PDF updated and uploaded
+- `@` - Change key
 
 ## Proposed Additions
 
