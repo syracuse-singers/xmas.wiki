@@ -53,7 +53,7 @@ Caveat: This is probably NOT the final list of tunes to include in the songbook 
 These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
 
 - `DONE` - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
-- `DONE/PDF` - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
+- `DONE` - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
 
 I will need to get the words to align to a version of the tune. 
 
