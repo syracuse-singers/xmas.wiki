@@ -1,14 +1,3 @@
-## Legend
-
-- `0` - No changes required
-- `*` - Standardize field order
-- `%` - Standardize `%%score` convention for parts
-- `^` - Add drumming note
-- `$` - Add separator between tune block and lyric block
-- `@` - Change key (starting note)
-- `N` - New
-- `P` - PDF updated and uploaded
-
 ## 2026 Songbook
 
 Here are the songs where the abc has been "corrected". 
@@ -44,9 +33,20 @@ Here are the songs where the abc has been "corrected".
 - [ ] wintertime.abc `*`
 - [ ] wren-song.abc `* ^ $`
 
-I haven't produced corresponding PDF scores for any of these yet. 
+I am now starting to produce corresponding individual PDF scores. Items that are "done" - i.e., both abc and pdf files edited and uploaded - are marked with a check in the checkbox in front of each file. 
 
 Caveat: This is probably NOT be the final list of tunes to include in the songbook - it needs to be reviewed by the group.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
+
+### Legend
+
+- `0` - No changes required
+- `*` - Standardize field order
+- `%` - Standardize `%%score` convention for parts
+- `^` - Add drumming note
+- `$` - Add separator between tune block and lyric block
+- `@` - Change key (starting note)
+- `N` - New
+- `P` - PDF updated and uploaded
 
 ## Proposed Additions
 
