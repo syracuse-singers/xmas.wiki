@@ -54,7 +54,7 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 - [x] holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
 - [x] joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
 
-I will to figure out how to align the new words to the existing tune. 
+I will try to figure out how to align the new words to the existing tune. 
 
 - [ ] trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
 
