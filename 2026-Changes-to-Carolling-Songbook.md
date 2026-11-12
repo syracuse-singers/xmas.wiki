@@ -1,11 +1,11 @@
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected". 
+Here are the songs where the abc has been "corrected". <span style="display:none">: upload revised file</span>
 
 - [x] apple-tree-wassail.abc `* P`
-- [ ] arise-hail-joyful-day.abc `* % ^ $`
-- [ ] boars-head.abc `* % ^ $`
-- [ ] boys-carol.abc `* % ^ $`
+- [x] arise-hail-joyful-day.abc `* % ^ $`
+- [x] boars-head.abc `* % ^ $`
+- [x] boys-carol.abc `* % ^ $`
 - [ ] chanukah-solstice.abc `0`
 - [ ] chariots__harmony.abc `* % ^ $`
 - [ ] death-or-glory-wassail.abc `* ^ $`
@@ -70,10 +70,10 @@ Gower: start on D natural
 Good King Wenceslas: Start on F4, the F above middle C (key of Bflat, one flat)
 ```
 
-- come-see-the-boys-go-round.abc
-- cutty-wren.abc
-- gower-wassail.abc
-- good-king-wenceslaus.abc
+- [ ] come-see-the-boys-go-round.abc
+- [ ] cutty-wren.abc
+- [ ] gower-wassail.abc
+- [ ] good-king-wenceslaus.abc
 
 ## Not included in the 2026 songbook
 
