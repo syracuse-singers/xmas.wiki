@@ -12,7 +12,7 @@ Here are the songs where the abc has been "corrected".
 - [ ] down-in-yon-forest.abc `* % ^ $`
 - [ ] gloucestershire-wassail.abc `* % ^`
 - [ ] holly-and-ivy_karpeles.abc `* % ^ $`
-- [ ] holly-and-ivy_secular.abc `N`
+- [x] holly-and-ivy_secular.abc `N P`
 - [ ] hunting-the-cutty-wren.abc `* $`
 - [ ] hunting-the-wren.abc `* $`
 - [ ] in-praise-of-christmas.abc `*`
@@ -35,7 +35,7 @@ Here are the songs where the abc has been "corrected".
 
 I am now starting to produce corresponding individual PDF scores. Items that are "done" - i.e., both abc and pdf files edited and uploaded - are marked with a check in the checkbox in front of each file. 
 
-Caveat: This is probably NOT be the final list of tunes to include in the songbook - it needs to be reviewed by the group.  We need to also review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
+Caveat: This is probably NOT the final list of tunes to include in the songbook - it needs to be reviewed by the group.  We also need to review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
 
 ### Legend
 
