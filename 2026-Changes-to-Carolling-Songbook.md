@@ -1,6 +1,6 @@
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected".: upload revised file
+Here are the songs where the abc has been "corrected"  : upload revised file
 
 - [x] apple-tree-wassail.abc `*`
 - [x] arise-hail-joyful-day.abc `* % ^ $`
@@ -13,10 +13,10 @@ Here are the songs where the abc has been "corrected".: upload revised file
 - [x] gloucestershire-wassail.abc `* % ^`
 - [x] holly-and-ivy_karpeles.abc `* % ^ $`
 - [x] holly-and-ivy_secular.abc `N`
-- [ ] hunting-the-cutty-wren.abc `* $`
-- [ ] hunting-the-wren.abc `* $`
-- [ ] in-praise-of-christmas.abc `*`
-- [ ] in-the-bleak-midwinter.abc `* % ^`
+- [x] hunting-the-cutty-wren.abc `* $`
+- [x] hunting-the-wren.abc `* $`
+- [x] in-praise-of-christmas.abc `*`
+- [x] in-the-bleak-midwinter.abc `* % ^`
 - [x] joy-shall-be-yours.abc `N`
 - [ ] liverpool.abc `*`
 - [ ] lo-how-a-rose.abc `* % ^ $`
