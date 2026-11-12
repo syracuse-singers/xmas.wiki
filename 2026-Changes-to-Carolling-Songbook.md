@@ -15,34 +15,34 @@ Here are the songs where the abc has been "corrected".
 
 - [x] apple-tree-wassail.abc `* P`
 - [ ] arise-hail-joyful-day.abc `* % ^ $`
-- boars-head.abc `* % ^ $`
-- boys-carol.abc `* % ^ $`
-- chanukah-solstice.abc `0`
-- chariots__harmony.abc `* % ^ $`
-- death-or-glory-wassail.abc `* ^ $`
-- down-in-yon-forest.abc `* % ^ $`
-- gloucestershire-wassail.abc `* % ^`
-- holly-and-ivy_karpeles.abc `* % ^ $`
-- holly-and-ivy_secular.abc `N`
-- hunting-the-cutty-wren.abc `* $`
-- hunting-the-wren.abc `* $`
-- in-praise-of-christmas.abc `*`
-- in-the-bleak-midwinter.abc `* % ^`
-- joy-shall-be-yours.abc `N P`
-- liverpool.abc `*`
-- lo-how-a-rose.abc `* % ^ $`
-- macaronic-carol.abc `* % ^ $`
-- o-little-one-sweet.abc `* %`
-- orientus-partibus.abc `* ^ $`
-- over-the-hill.abc `*`
-- please-to-see-the-king.abc `* % ^ $`
-- rolling-downward.abc `* ^ $`
-- rumsey-road-wassail.abc `* ^ $`
-- shepherds-arise.abc `* ^ $`
-- sherburne.abc `* % ^`
-- somerset-wassail.abc `* % ^`
-- wintertime.abc `*`
-- wren-song.abc `* ^ $`
+- [ ] boars-head.abc `* % ^ $`
+- [ ] boys-carol.abc `* % ^ $`
+- [ ] chanukah-solstice.abc `0`
+- [ ] chariots__harmony.abc `* % ^ $`
+- [ ] death-or-glory-wassail.abc `* ^ $`
+- [ ] down-in-yon-forest.abc `* % ^ $`
+- [ ] gloucestershire-wassail.abc `* % ^`
+- [ ] holly-and-ivy_karpeles.abc `* % ^ $`
+- [ ] holly-and-ivy_secular.abc `N`
+- [ ] hunting-the-cutty-wren.abc `* $`
+- [ ] hunting-the-wren.abc `* $`
+- [ ] in-praise-of-christmas.abc `*`
+- [ ] in-the-bleak-midwinter.abc `* % ^`
+- [x] joy-shall-be-yours.abc `N P`
+- [ ] liverpool.abc `*`
+- [ ] lo-how-a-rose.abc `* % ^ $`
+- [ ] macaronic-carol.abc `* % ^ $`
+- [ ] o-little-one-sweet.abc `* %`
+- [ ] orientus-partibus.abc `* ^ $`
+- [ ] over-the-hill.abc `*`
+- [ ] please-to-see-the-king.abc `* % ^ $`
+- [ ] rolling-downward.abc `* ^ $`
+- [ ] rumsey-road-wassail.abc `* ^ $`
+- [ ] shepherds-arise.abc `* ^ $`
+- [ ] sherburne.abc `* % ^`
+- [ ] somerset-wassail.abc `* % ^`
+- [ ] wintertime.abc `*`
+- [ ] wren-song.abc `* ^ $`
 
 I haven't produced corresponding PDF scores for any of these yet. 
 
