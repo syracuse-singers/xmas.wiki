@@ -6,13 +6,15 @@
 - `^` - Add drumming note
 - `$` - Add separator between tune block and lyric block
 - `@` - Change key (starting note)
+- `N` - New
+- `P` - PDF updated and uploaded
 
 ## 2026 Songbook
 
 Here are the songs where the abc has been "corrected". 
 
-- apple-tree-wassail.abc `0`
-- arise-hail-joyful-day.abc `* % ^ $`
+- [x] apple-tree-wassail.abc `* P`
+- [ ] arise-hail-joyful-day.abc `* % ^ $`
 - boars-head.abc `* % ^ $`
 - boys-carol.abc `* % ^ $`
 - chanukah-solstice.abc `0`
@@ -21,11 +23,12 @@ Here are the songs where the abc has been "corrected".
 - down-in-yon-forest.abc `* % ^ $`
 - gloucestershire-wassail.abc `* % ^`
 - holly-and-ivy_karpeles.abc `* % ^ $`
-- holly-and-ivy_secular.abc `* % ^ $`
+- holly-and-ivy_secular.abc `N`
 - hunting-the-cutty-wren.abc `* $`
 - hunting-the-wren.abc `* $`
 - in-praise-of-christmas.abc `*`
 - in-the-bleak-midwinter.abc `* % ^`
+- joy-shall-be-yours.abc `N P`
 - liverpool.abc `*`
 - lo-how-a-rose.abc `* % ^ $`
 - macaronic-carol.abc `* % ^ $`
@@ -49,8 +52,11 @@ Caveat: This is probably NOT be the final list of tunes to include in the songbo
 
 These are derived from the group's review of the 2026 "Carolling follow-up meeting" [spreadsheet](https://tinyurl.com/222bzved) that Karin compiled. 
 
-- DONE - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
-- IN PROGRESS [1](https://github.com/syracuse-singers/xmas/commit/712bd3c246d96351de619ae0f5bb079bf8b0a4d1#r2) [2](https://github.com/syracuse-singers/xmas/commit/b69051abcbea33160618a986f6fb269d11c63b26) - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
+- `DONE` - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
+- `DONE/PDF` - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
+
+I will need to get the words to align to a version of the tune. 
+
 - trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
 
 ## Proposed Key Changes
@@ -63,8 +69,6 @@ Cutty Wren: start on G3, the G below middle C. (key of Dminor, 1 flat)
 Gower: start on D natural
 Good King Wenceslas: Start on F4, the F above middle C (key of Bflat, one flat)
 ```
-
-These require the most work on my part and, importantly, need my `abcm2ps` program to be working (which it isn't). Therefore, I'm doing these last. 
 
 - come-see-the-boys-go-round.abc
 - cutty-wren.abc
