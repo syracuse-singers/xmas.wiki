@@ -1,6 +1,12 @@
 ## 2026 Songbook
 
-Here are the songs where the abc has been "corrected"
+The items that have been checked off have had their abc edited and a new PDF music score produced.
+
+The items that are still unchecked are the four items the were designated as needing a [key change](#proposed-key-changes). 
+
+Caveat: This may not be the final list of tunes to include in the songbook - it needs to be reviewed by the group.  
+
+We also need to review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
 
 - [x] apple-tree-wassail.abc `*`
 - [x] arise-hail-joyful-day.abc `* % ^ $`
@@ -37,10 +43,6 @@ Here are the songs where the abc has been "corrected"
 - [x] wintertime.abc `*`
 - [x] wren-song.abc `* ^ $`
 
-I am now starting to produce corresponding individual PDF scores. When both the abc and pdf files have been edited/created and uploaded to the repository, they are marked with a checkmark in the checkbox in front of each item. 
-
-Caveat: This is probably NOT the final list of tunes to include in the songbook - it needs to be reviewed by the group.  We also need to review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
-
 ### Legend
 
 - `N` - New
@@ -72,11 +74,6 @@ Cutty Wren: start on G3, the G below middle C. (key of Dminor, 1 flat)
 Gower: start on D natural
 Good King Wenceslas: Start on F4, the F above middle C (key of Bflat, one flat)
 ```
-
-- [ ] come-see-the-boys-go-round.abc
-- [ ] cutty-wren.abc
-- [ ] gower-wassail.abc
-- [ ] good-king-wenceslaus.abc
 
 ## Not included in the 2026 songbook
 
