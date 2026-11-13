@@ -60,7 +60,7 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
 - trees-are-all-bare.abc (amalgam of lyrics from Jackie Oates and Bob Copper)
 
-Technically, since we never considered singing it previously, Liverpool is also "new" despite be transcribed in 2020.
+Technically, Liverpool is also "new", since despite being transcribed in 2020 and being included in the aging 2021 songbook, we never considered working it up until this year.
 
 ## Proposed Key Changes
 
