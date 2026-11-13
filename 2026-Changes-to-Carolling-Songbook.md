@@ -14,14 +14,14 @@ We also need to review the list at the end of [songs not included in the 2026 so
 - [x] boys-carol.abc `* % ^ $`
 - [x] chanukah-solstice.abc `0`
 - [x] chariots__harmony.abc `* % ^ $`
-- [ ] come-see-the-boys-go-round.abc
-- [ ] cutty-wren.abc
+- [x] come-see-the-boys-go-round.abc `K * ^ $`
+- [x] cutty-wren.abc `K * $`
 - [x] death-or-glory-wassail.abc `* ^ $`
 - [x] down-in-yon-forest.abc `* % ^`
 - [x] gloucestershire-wassail.abc `* % ^`
-- [ ] gower-wassail.abc
-- [ ] good-king-wenceslaus.abc
-- [x] holly-and-ivy_karpeles.abc `* % ^ $`
+- [x] good-king-wenceslaus.abc `K * ^ %`
+- [ ] gower-wassail.abc - see note below
+- [x] holly-and-ivy _karpeles.abc `* % ^ $`
 - [x] holly-and-ivy_secular.abc `N`
 - [x] hunting-the-cutty-wren.abc `* $`
 - [x] hunting-the-wren.abc `* $`
@@ -51,7 +51,7 @@ We also need to review the list at the end of [songs not included in the 2026 so
 - `%` - Standardize `%%score` convention for parts
 - `^` - Add drumming note
 - `$` - Add separator between tune block and lyric block
-- `@` - Change key
+- `K` - Change key
 
 ## Proposed Additions
 
@@ -71,9 +71,11 @@ Here are the key changes Karin compiled on October 22 from suggestions made by D
 ```
 Come See the Boys: start on F4, the F above middle C (key of Bflat, two flats)
 Cutty Wren: start on G3, the G below middle C. (key of Dminor, 1 flat)
-Gower: start on D natural
 Good King Wenceslas: Start on F4, the F above middle C (key of Bflat, one flat)
+Gower - start on C4, middle C (key of B)
 ```
+
+Tom disagrees with the proposal to change Gower from the key of B to the key of Ab. The original was already borderline too low for him. Putting a step lower makes it nearly impossible. He counters with a proposal to put it back into where it was originally: the key of D. 
 
 ## Not included in the 2026 songbook
 
