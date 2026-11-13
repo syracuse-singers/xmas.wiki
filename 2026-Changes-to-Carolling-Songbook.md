@@ -2,8 +2,6 @@
 
 The items that have been checked off have had their abc edited and a new PDF music score produced.
 
-The items that are still unchecked are the four items the were designated as needing a [key change](#proposed-key-changes). 
-
 Caveat: This may not be the final list of tunes to include in the songbook - it needs to be reviewed by the group.  
 
 We also need to review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
@@ -20,7 +18,7 @@ We also need to review the list at the end of [songs not included in the 2026 so
 - [x] down-in-yon-forest.abc `* % ^`
 - [x] gloucestershire-wassail.abc `* % ^`
 - [x] good-king-wenceslaus.abc `K * ^ %`
-- [ ] gower-wassail.abc - see note below
+- [ ] gower-wassail.abc - see [note below](#proposed-key-changes)
 - [x] holly-and-ivy _karpeles.abc `* % ^ $`
 - [x] holly-and-ivy_secular.abc `N`
 - [x] hunting-the-cutty-wren.abc `* $`
