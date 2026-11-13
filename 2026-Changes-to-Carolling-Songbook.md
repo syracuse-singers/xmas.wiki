@@ -2,7 +2,7 @@
 
 The items that have been checked off have had their abc edited and a new PDF music score produced.
 
-Caveat: This may not be the final list of tunes to include in the songbook - it needs to be reviewed by the group.  
+Caveat: This may not be the final list of tunes to include in the songbook - it needs to be reviewed by the group. This list should now be in agreement with the public facing homepage for the [Syracuse Carolling group](https://syracuse-singers.github.io/xmas/), with the exception of Gower Wassail, which hasn't been revised until we can work out a better key.
 
 We also need to review the list at the end of [songs not included in the 2026 songbook](#not-included-in-the-2026-songbook), to determine if anything was accidentally left out.
 
