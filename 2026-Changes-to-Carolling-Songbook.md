@@ -37,6 +37,7 @@ We also need to review the list at the end of [songs not included in the 2026 so
 - [x] rumsey-road-wassail.abc `* ^ $`
 - [x] shepherds-arise.abc `* ^ $`
 - [x] sherburne.abc `* % ^`
+- [x] trees-are-all-bare.abc `N`
 - [x] somerset-wassail.abc `* % ^`
 - [x] wintertime.abc `*`
 - [x] wren-song.abc `* ^ $`
@@ -57,10 +58,7 @@ These are derived from the group's review of the 2026 "Carolling follow-up meeti
 
 - holly-and-ivy_secular.abc (secular lyrics from The Wilderness Yet)
 - joy-shall-be-yours.abc (music by Adams-McDowell; words by Kenneth Grahame)
-
-I will try to figure out how to align the new words to the existing tune. 
-
-- trees-are-all-bare.abc (alternate lyrics from Jackie Oates)
+- trees-are-all-bare.abc (amalgam of lyrics from Jackie Oates and Bob Copper)
 
 ## Proposed Key Changes
 
