@@ -73,11 +73,15 @@ with the formatting directive being:
 
 Although we sing a cappella, we've recently added a member who plays a frame drum. This has been especially helpful for when we sing in noisier venues. To that end, we are beginning to add a note that follows directly after the K: field and before the music block. This example is typical, but wording can vary appropriate to the song.
 
+BTW, I learned the hard way that any text inside the `%%begintext` and `%%endtext` directives needs to be prefaced with `%%`, as in the example. Otherwise, should you ever transpose the key, all letters between a-g will be treated as notes to be changed. At least that's the case when using the EasyABC program. It makes for some interesting encryption possibilities, but isn't otherwise terribly useful. This is true no matter where in your abc file such notes occur.
+
+Note to self: at some point go back and fix all the notes to add the `%%` before the drumming instruction. And possibly some of the text in the word blocks.
+
 ```
 %
 %%textfont Times-Italic 14
 %%begintext fill
-Drumming: 4 beat lead in; quiet drumming throughout
+%%Drumming: 4 beat lead in; drumming throughout
 %%endtext
 %%vskip 1.0cm
 %
