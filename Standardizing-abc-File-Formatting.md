@@ -92,7 +92,7 @@ Drumming: 5 beat lead in; drumming throughout
 Drumming: 7 beat lead in; drumming throughout
 ```
 
-BTW, I learned the hard way that any text inside the `%%begintext` and `%%endtext` directives needs to be prefaced with `%%`, as in the example. Otherwise, should you ever transpose the key, all letters between a-g will be treated as notes to be changed. At least that's the case when using the EasyABC program. It makes for some interesting encryption possibilities, but isn't otherwise terribly useful. This is true no matter where in your abc file such notes occur.
+BTW, I learned the hard way that any text inside the `%%begintext` and `%%endtext` directives needs to be prefaced with `%%`, as in the example. Otherwise, should you ever transpose the key, all letters in the text between a-g will be treated as notes to be transposed. At least that's the case when using the EasyABC program. It makes for some interesting encryption possibilities, but isn't otherwise terribly useful. This is true no matter where in your abc file such notes occur.
 
 Note to self: at some point go back and fix all the notes to add the `%%` before the drumming instruction. And possibly some of the text in the word blocks.
 
@@ -118,5 +118,5 @@ If, instead, need to start the word block on a new page, use the `%%newpage` dir
 
 ### Other Useful Directives
 
-- When we want each staff to contain ⟨n⟩ measures, we use the `%%barsperstaff ⟨n⟩` directive in the source.
-- If the last line contains fewer measures that do not extend to the entire width of the page, we can force the alignment using the `%%stretchlast` directive.
+- When we want each staff to contain ⟨n⟩ measures, we use the `%%barsperstaff ⟨n⟩` directive in the source. This is treated by `abcm2ps` as merely a suggestion, so don't count on uniformity of execution. I'm going to try out `abc2svg` as an alternative, since `abcm2ps` is no longer supported.
+- If the last line contains fewer measures that do not extend to the entire width of the page, we can force the alignment using the `%%stretchlast` directive. Again, `abcm2ps` treats this as merely a suggestion. 
